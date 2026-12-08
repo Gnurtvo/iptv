@@ -1,1 +1,5 @@
-
+#EXTM3U
+#EXTINF:-1 group-title="Quốc gia",VTV1 HD
+https://duong-dan-luong-phat/vtv1/playlist.m3u8
+#EXTINF:-1 group-title="Giải trí",Tên kênh khác
+https://duong-dan-luong-phat/kenh2/index.m3u8
